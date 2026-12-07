@@ -3,7 +3,7 @@ const Challenge = require('../models/challenge')
 const path = require('path');
 const fs = require('fs');
 const http = require('http');
-const request = require('request');
+//const request = require('request');
 const Ticket = require('../models/ticket');
 const crypto = require('crypto');
 const wrench = 'c6a1d2f21b69f31b87e19348747d41fc'; 
@@ -454,7 +454,7 @@ exports.logout = (req, res, next) => {
   }
 
 // Add note with any link
-exports.addNoteWithLink = (req, res) => {
+/*exports.addNoteWithLink = (req, res) => {
   const { url } = req.body; //get the URL from the request body
   if(!url){
     return res.send('url parameter missing');}
@@ -484,7 +484,7 @@ exports.addNoteWithLink = (req, res) => {
     }
   });
 }
-
+*/
 exports.checkTicket = (req, res) => {
   const { ticketno } = req.body;
   if (!ticketno) {

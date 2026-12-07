@@ -16,7 +16,6 @@
     "express-fileupload": "^1.4.0",
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^7.0.1",
-    "request": "^2.88.2",
     "swagger-ui-express": "^4.6.2",
     "yamljs": "^0.3.0"
   }

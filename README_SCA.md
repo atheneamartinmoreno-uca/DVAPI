@@ -148,7 +148,3 @@ En el panel de Snyk, tras el cambio, el proyecto `src/package.json` pasa de 18 a
 
 ![Tras la mitigación: express-fileupload](evidencias_sca/10_tras_mitigacion_express_fileupload.png)
 
-## 7. Notas
-
-- No se incluyen `node_modules`; se instalan con `npm install`.
-- DVAPI es una aplicación **deliberadamente vulnerable** con fines didácticos: no debe desplegarse en un entorno expuesto.
